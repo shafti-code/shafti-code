@@ -8,4 +8,4 @@
 
 
 >[!Important]
->This page is deprecated, i dont post to github anymore, refer to (codeberg)[https://codeberg.org/shafti-code]
+>This page is deprecated, i dont post to github anymore, refer to [codeberg](https://codeberg.org/shafti-code)
